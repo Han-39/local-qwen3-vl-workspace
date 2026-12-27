@@ -1,0 +1,17 @@
+# Versions pinned against the verified Python 3.13 / Windows environment.
+# PyTorch is installed separately by setup.bat from the CUDA wheel index
+# (torch 2.9.1+cu128); this pin is satisfied by that installation. If this file
+# is installed alone, pip resolves the standard PyPI build of the same version.
+torch==2.9.1
+torchvision==0.24.1
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+accelerate==1.16.0
+gradio==6.34.0
+gradio_client==2.7.2
+huggingface_hub==2.8.0
+modelscope==1.40.3
+numpy==2.5.5
+Pillow==13.0.0
+psutil==7.2.2

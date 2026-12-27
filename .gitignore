@@ -1,0 +1,10 @@
+.venv/
+.cache/
+.tools/
+pip-*/
+models/
+__pycache__/
+*.pyc
+*.log
+Thumbs.db
+.DS_Store
